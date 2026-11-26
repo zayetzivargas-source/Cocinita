@@ -1,0 +1,139 @@
+:root {
+  --bg-space: #11101d;
+  --bg-card: #1b1a2e;
+  --bg-nav: #161526;
+  --accent-pastel: #e0b0ff;
+  --accent-pink: #f4a6d7;
+}
+
+body {
+  background-color: var(--bg-space);
+  color: #f1f1f5;
+}
+
+.bg-astro-nav {
+  background-color: var(--bg-nav);
+  border-bottom: 1px solid rgba(224, 176, 255, 0.2);
+}
+
+.bg-astro-card {
+  background-color: var(--bg-card);
+}
+
+.text-pastel {
+  color: var(--accent-pastel) !important;
+}
+
+.bg-pastel {
+  background-color: var(--accent-pastel) !important;
+}
+
+.border-pastel {
+  border-color: rgba(224, 176, 255, 0.4) !important;
+}
+
+.btn-pastel {
+  background-color: var(--accent-pastel);
+  color: #161526;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-pastel:hover {
+  background-color: var(--accent-pink);
+  color: #161526;
+}
+
+.btn-outline-pastel {
+  border: 1px solid var(--accent-pastel);
+  color: var(--accent-pastel);
+}
+
+.btn-outline-pastel:hover {
+  background-color: var(--accent-pastel);
+  color: #161526;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(10, 9, 20, 0.8);
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 1.5rem 0;
+}
+
+#input-filtro,
+#input-api,
+#login-user,
+#login-pass {
+  color: #f1f1f5 !important;
+  background-color: var(--bg-card) !important;
+}
+
+#input-filtro:focus,
+#input-api:focus,
+#login-user:focus,
+#login-pass:focus {
+  color: #ffffff !important;
+  background-color: #23213b !important;
+  border-color: var(--accent-pastel) !important;
+  box-shadow: 0 0 0 0.2rem rgba(224, 176, 255, 0.25) !important;
+}
+
+#input-filtro::placeholder,
+#input-api::placeholder,
+#login-user::placeholder,
+#login-pass::placeholder {
+  color: #a6a4bd !important;
+  opacity: 1;
+}
+
+#input-filtro,
+#input-api,
+#login-user,
+#login-pass,
+#edit-titulo,
+#edit-categoria,
+#edit-area,
+#edit-ingredientes,
+#edit-pasos {
+  color: #f1f1f5 !important;
+  background-color: var(--bg-card) !important;
+}
+
+#input-filtro:focus,
+#input-api:focus,
+#login-user:focus,
+#login-pass:focus,
+#edit-titulo:focus,
+#edit-categoria:focus,
+#edit-area:focus,
+#edit-ingredientes:focus,
+#edit-pasos:focus {
+  color: #ffffff !important;
+  background-color: #23213b !important;
+  border-color: var(--accent-pastel) !important;
+  box-shadow: 0 0 0 0.2rem rgba(224, 176, 255, 0.25) !important;
+}
+
+#input-filtro::placeholder,
+#input-api::placeholder,
+#login-user::placeholder,
+#login-pass::placeholder,
+#edit-titulo::placeholder,
+#edit-categoria::placeholder,
+#edit-area::placeholder,
+#edit-ingredientes::placeholder,
+#edit-pasos::placeholder {
+  color: #a6a4bd !important;
+  opacity: 1;
+}
